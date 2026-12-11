@@ -1,0 +1,4 @@
+# Local Dagster instance configuration.
+# Default local persistent storage is used.
+
+{}

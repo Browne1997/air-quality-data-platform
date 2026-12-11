@@ -1,0 +1,281 @@
+{
+  "manifest_version": "1.0",
+  "dataset_id": "eea_pm25_portugal_2025_exploration",
+  "dataset_purpose": "exploration",
+  "provider": "European Environment Agency",
+  "dataset_name": "European air quality measurements",
+  "acquisition": {
+    "method": "manual_download",
+    "date": "2026-12-07",
+    "source_url": null
+  },
+  "download_parameters": {
+    "country": "Portugal",
+    "country_code": "PT",
+    "pollutant": "PM2.5",
+    "data_category": "E1a",
+    "requested_start_date": "2025-01-01",
+    "requested_end_date": "2026-01-01"
+  },
+  "archive": {
+    "path": "data/exploration/eea/ParquetFiles.zip",
+    "format": "zip",
+    "size_bytes": 467528,
+    "sha256": "2e607c8614e906e39df7b56b2c2151187f0e98c63deb7ce4b60fbe6a371e351a",
+    "contained_file_format": "parquet",
+    "contained_file_count": 30,
+    "internal_directory": "E1a"
+  },
+  "verification": {
+    "archive_integrity": "passed",
+    "checksum_match": true,
+    "download_parameters_confirmed": true,
+    "schema_validated": false,
+    "data_quality_validated": false,
+    "station_metadata_validated": false,
+    "schema_discovered": true,
+    "dataset_profiled": true
+  },
+  "observed_coverage": {
+    "earliest_measurement_start": "2025-01-01T00:00:00",
+    "latest_measurement_end": "2026-01-01T00:00:00",
+    "timestamp_timezone": "frequency_dependent",
+    "sampling_point_count": 30,
+    "station_count": null,
+    "observation_count": 228492,
+    "pollutant_code": 6001,
+    "measurement_unit": "ug.m-3",
+    "measurement_frequencies": {
+      "hourly": {
+        "sampling_points": 28,
+        "records": 227762
+      },
+      "daily": {
+        "sampling_points": 2,
+        "records": 730
+      }
+    },
+    "timestamp_conventions": {
+      "hourly": {
+        "source_timezone": "UTC+01:00",
+        "fixed_offset": true,
+        "daylight_saving_adjustment": false,
+        "silver_timezone": "UTC",
+        "normalisation": "subtract_one_hour"
+      },
+      "daily": {
+        "source_timezone": "original_reported_timezone",
+        "normalisation_policy_selected": false
+      },
+      "result_time": {
+        "timezone": null,
+        "timezone_verified": false,
+        "first_publication_time_established": false
+      },
+      "raw_timestamp_preservation_required": true,
+      "semantic_reference": "https://eeadmz1-downloads-webapp.azurewebsites.net/content/documentation/How_To_Downloads.pdf"
+    }
+  },
+  "licensing": {
+    "license": null,
+    "attribution_requirements": null,
+    "verified": false
+  },
+  "profiling": {
+    "status": "completed",
+    "script": "scripts/exploration/profile_eea.py",
+    "source_files_profiled": 30,
+    "duplicate_candidate_key_groups": 0,
+    "null_concentration_values": 0,
+    "zero_concentration_values": 52576,
+    "null_data_capture_values": 228492,
+    "validity_flag_counts": {
+      "1": 179910,
+      "-1": 37958,
+      "2": 10624
+    },
+    "verification_flag_counts": {
+      "1": 228492
+    },
+    "median_result_time_difference_days": 438.08,
+    "flag_definitions_verified": false
+  },
+  "temporal_continuity": {
+    "status": "completed",
+    "profiling_date": "2026-12-08",
+    "script": "scripts/exploration/profile_temporal_continuity.py",
+    "station_code": "PT03071",
+    "station_name": "Olivais",
+    "sampling_point": "PT/SPO-PT03071_06001_100",
+    "historical_year": 2025,
+    "timestamp_convention": "original_source",
+    "expected_hours": 8760,
+    "missing_timestamps": 0,
+    "duplicate_timestamp_validation_passed": true,
+    "hourly_interval_validation_passed": true,
+    "quality_selection": {
+      "status": "provisional",
+      "validity": 1,
+      "verification": 1,
+      "finite_non_null_concentration_required": true,
+      "official_flag_definitions_verified": false
+    },
+    "coverage": {
+      "usable_hours": 8724,
+      "excluded_hours": 36,
+      "usable_coverage_pct": 99.589,
+      "usable_zero_concentrations": 0,
+      "excluded_zero_concentrations": 36,
+      "months_with_complete_usable_coverage": 7,
+      "minimum_monthly_coverage_pct": 97.78
+    },
+    "continuity": {
+      "excluded_period_count": 6,
+      "excluded_total_hours": 36,
+      "longest_excluded_period_hours": 16,
+      "mean_excluded_period_hours": 6,
+      "usable_sequence_count": 7,
+      "longest_usable_sequence_hours": 3223,
+      "shortest_usable_sequence_hours": 6,
+      "equipment_outages_confirmed": false
+    },
+    "training_eligibility": {
+      "forecast_horizon_hours": 24,
+      "history_includes_current_observation": true,
+      "complete_history_required": true,
+      "usable_target_required": true,
+      "imputation_applied": false,
+      "scenarios": [
+        {
+          "history_hours": 1,
+          "potential_samples": 8736,
+          "eligible_samples": 8664,
+          "excluded_samples": 72,
+          "eligible_pct": 99.18
+        },
+        {
+          "history_hours": 24,
+          "potential_samples": 8713,
+          "eligible_samples": 8520,
+          "excluded_samples": 193,
+          "eligible_pct": 97.78
+        },
+        {
+          "history_hours": 72,
+          "potential_samples": 8665,
+          "eligible_samples": 8232,
+          "excluded_samples": 433,
+          "eligible_pct": 95.0
+        },
+        {
+          "history_hours": 168,
+          "potential_samples": 8569,
+          "eligible_samples": 7656,
+          "excluded_samples": 913,
+          "eligible_pct": 89.35
+        }
+      ],
+      "publication_latency_assessed": false,
+      "weather_availability_assessed": false,
+      "chronological_splits_implemented": false,
+      "final_history_window_selected": false
+    }
+  },
+  "quality_policy_assessment": {
+    "assessment_date": "2026-12-08",
+    "status": "completed",
+    "script": "scripts/exploration/profile_eea_validity_policy.py",
+    "semantic_reference": {
+      "title": "Air Quality e-Reporting implementation guidance",
+      "version": "2.0.1",
+      "page": 49,
+      "url": "https://www.eionet.europa.eu/aqportal/doc/IPR%20guidance_2.0.1_final.pdf#page=49",
+      "guidance_definitions_established": true,
+      "current_vocabularies_verified": false
+    },
+    "observed_validity_codes": [
+      -1,
+      1,
+      2
+    ],
+    "observed_verification_codes": [
+      1
+    ],
+    "policies": {
+      "strict": {
+        "validity_codes": [
+          1
+        ],
+        "verification_codes": [
+          1
+        ]
+      },
+      "provider_valid": {
+        "validity_codes": [
+          1,
+          2,
+          3
+        ],
+        "verification_codes": [
+          1
+        ]
+      }
+    },
+    "finite_non_null_concentration_required": true,
+    "hourly_comparison": {
+      "total_records": 227762,
+      "strict_eligible_records": 179702,
+      "provider_valid_eligible_records": 190325,
+      "additional_eligible_records": 10623,
+      "provider_invalid_records": 37437,
+      "sampling_points": 28,
+      "annual_coverage_threshold_pct": 90,
+      "strict_points_meeting_threshold": 13,
+      "revised_points_meeting_threshold": 15
+    },
+    "affected_hourly_stations": [
+      {
+        "station_code": "PT01048",
+        "strict_hours": 3581,
+        "revised_hours": 8196,
+        "additional_hours": 4615
+      },
+      {
+        "station_code": "PT01044",
+        "strict_hours": 3291,
+        "revised_hours": 7157,
+        "additional_hours": 3866
+      },
+      {
+        "station_code": "PT01050",
+        "strict_hours": 6094,
+        "revised_hours": 8236,
+        "additional_hours": 2142
+      }
+    ],
+    "olivais_comparison": {
+      "station_code": "PT03071",
+      "strict_hours": 8724,
+      "provider_valid_hours": 8724,
+      "additional_hours": 0,
+      "previous_temporal_results_unchanged": true
+    },
+    "architecture_decision": "docs/decisions/0006-measurement-quality-policy.md",
+    "final_model_policy_selected": false,
+    "operational_quality_policy_selected": false
+  },
+  "implementation_selection": {
+    "status": "selected_for_initial_implementation",
+    "decision_date": "2026-12-11",
+    "station_name": "Olivais",
+    "eea_station_code": "PT03071",
+    "apa_station_id": 3071,
+    "sampling_point": "PT/SPO-PT03071_06001_100",
+    "pollutant": "PM2.5",
+    "prediction_horizon_hours": 24,
+    "prediction_horizon_reference": "issuance_time",
+    "decision_reference": "docs/decisions/0009-initial-source-and-station-selection.md",
+    "configuration_reference": "config/project.yaml",
+    "production_readiness_established": false
+  }
+}

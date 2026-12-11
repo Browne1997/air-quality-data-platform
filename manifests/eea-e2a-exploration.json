@@ -1,0 +1,320 @@
+{
+  "manifest_version": "1.0",
+  "dataset_id": "eea_pm25_portugal_e2a_exploration",
+  "dataset_purpose": "operational_ingestion_feasibility",
+  "provider": "European Environment Agency",
+  "data_category": "E2a",
+  "api_dataset_code": 1,
+  "api_endpoint": "https://eeadmz1-downloads-api-appservice.azurewebsites.net/ParquetFile",
+  "country_code": "PT",
+  "pollutant": "PM2.5",
+  "pollutant_code": 6001,
+  "aggregation": "hour",
+  "measurement_unit": "ug.m-3",
+  "investigation_period": {
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-11"
+  },
+  "acquisitions": {
+    "initial_acquisition": {
+      "path": "data/exploration/eea/e2a/initial-response.bin",
+      "size_bytes": 58442,
+      "sha256": "67a1ca6d27cf8bc4f73e6086ef7d3f8689bed0ab1b8ab1e268cff5d1bf17f785",
+      "parquet_file_count": 25,
+      "zip_integrity_passed": true,
+      "request_parameters": {
+        "countries": [
+          "PT"
+        ],
+        "cities": [],
+        "pollutants": [
+          "http://dd.eionet.europa.eu/vocabulary/aq/pollutant/6001"
+        ],
+        "dataset": 1,
+        "dateTimeStart": "2026-12-01T10:00:00+00:00",
+        "dateTimeEnd": "2026-12-08T10:00:00+00:00",
+        "aggregationType": "hour",
+        "compress": true
+      },
+      "observation_count": 3974,
+      "sampling_point_count": 25,
+      "acquisition_date": "2026-12-08",
+      "acquired_at_utc": null,
+      "http_status": 200,
+      "http_status_evidence": "original acquisition output"
+    },
+    "boundary_test_a": {
+      "path": "data/exploration/eea/e2a/boundary-probes/20261208T102652668126Z/test_a_midnight/response.bin",
+      "size_bytes": 58442,
+      "sha256": "6d6c7401898fb40b00ff399b650f9cd45bc9ef496bcd77b04dff28c0c8919b99",
+      "parquet_file_count": 25,
+      "zip_integrity_passed": true,
+      "request_parameters": {
+        "countries": [
+          "PT"
+        ],
+        "cities": [],
+        "pollutants": [
+          "http://dd.eionet.europa.eu/vocabulary/aq/pollutant/6001"
+        ],
+        "dataset": 1,
+        "dateTimeStart": "2026-12-01T10:00:00+00:00",
+        "dateTimeEnd": "2026-12-08T00:00:00+00:00",
+        "aggregationType": "hour",
+        "compress": true
+      },
+      "acquired_at_utc": "2026-12-08T10:26:56.823780+00:00",
+      "observation_count": 3974,
+      "sampling_point_count": 25,
+      "acquisition_metadata_path": "data/exploration/eea/e2a/boundary-probes/20261208T102652668126Z/test_a_midnight/response-metadata.json"
+    },
+    "boundary_test_b": {
+      "path": "data/exploration/eea/e2a/boundary-probes/20261208T102652668126Z/test_b_next_midnight/response.bin",
+      "size_bytes": 59750,
+      "sha256": "59e6925e03ac0fcfece29b2d023d6fcbcc8287a37bc7103197f4cd599fcb113b",
+      "parquet_file_count": 25,
+      "zip_integrity_passed": true,
+      "request_parameters": {
+        "countries": [
+          "PT"
+        ],
+        "cities": [],
+        "pollutants": [
+          "http://dd.eionet.europa.eu/vocabulary/aq/pollutant/6001"
+        ],
+        "dataset": 1,
+        "dateTimeStart": "2026-12-01T10:00:00+00:00",
+        "dateTimeEnd": "2026-12-09T00:00:00+00:00",
+        "aggregationType": "hour",
+        "compress": true
+      },
+      "acquired_at_utc": "2026-12-08T10:26:58.497830+00:00",
+      "observation_count": 4144,
+      "sampling_point_count": 25,
+      "acquisition_metadata_path": "data/exploration/eea/e2a/boundary-probes/20261208T102652668126Z/test_b_next_midnight/response-metadata.json"
+    },
+    "repeated_acquisition": {
+      "path": "data/exploration/eea/e2a/repeated-acquisitions/20261209T144242113721Z/response.bin",
+      "size_bytes": 62073,
+      "sha256": "63b101b7bbf277057fee064ce3debf6465369354dba410b65afd059629bc377d",
+      "parquet_file_count": 25,
+      "zip_integrity_passed": true,
+      "request_parameters": {
+        "countries": [
+          "PT"
+        ],
+        "cities": [],
+        "pollutants": [
+          "http://dd.eionet.europa.eu/vocabulary/aq/pollutant/6001"
+        ],
+        "dataset": 1,
+        "dateTimeStart": "2026-12-01T10:00:00+00:00",
+        "dateTimeEnd": "2026-12-09T00:00:00+00:00",
+        "aggregationType": "hour",
+        "compress": true
+      },
+      "acquired_at_utc": "2026-12-09T14:42:43.672086+00:00",
+      "observation_count": 4800,
+      "sampling_point_count": 25,
+      "acquisition_metadata_path": "data/exploration/eea/e2a/repeated-acquisitions/20261209T144242113721Z/response-metadata.json",
+      "comparison": {
+        "previous_records": 4144,
+        "repeated_records": 4800,
+        "shared_keys": 4144,
+        "new_keys": 656,
+        "absent_keys": 0,
+        "change_categories": {
+          "identical": 3144,
+          "reporting_metadata_changed": 974,
+          "measurement_fields_changed": 26,
+          "new_observation": 656
+        },
+        "accounting_passed": true
+      }
+    },
+    "freshness_utc_plus_one": {
+      "path": "data/exploration/eea/e2a/freshness-probes/20261211T101849412659Z/response.bin",
+      "size_bytes": 49513,
+      "sha256": "8344ecdb73e03db361b4317d0cff5e4dea58ddfd3e73903cb3097ebae37aa5a1",
+      "parquet_file_count": 25,
+      "zip_integrity_passed": true,
+      "request_parameters": {
+        "countries": [
+          "PT"
+        ],
+        "cities": [],
+        "pollutants": [
+          "http://dd.eionet.europa.eu/vocabulary/aq/pollutant/6001"
+        ],
+        "dataset": 1,
+        "dateTimeStart": "2026-12-08T00:00:00+01:00",
+        "dateTimeEnd": "2026-12-12T00:00:00+01:00",
+        "aggregationType": "hour",
+        "compress": true
+      },
+      "acquired_at_utc": "2026-12-11T10:18:53.544261+00:00",
+      "observation_count": 2350,
+      "sampling_point_count": 25,
+      "acquisition_metadata_path": "data/exploration/eea/e2a/freshness-probes/20261211T101849412659Z/response-metadata.json",
+      "freshness": {
+        "acquired_at_utc": "2026-12-11T10:18:53.544261+00:00",
+        "source_timezone": "UTC+01:00",
+        "total_records": 2350,
+        "latest_measurement_end_utc": "2026-12-10T23:00:00+00:00",
+        "latest_eligible_end_utc": "2026-12-10T23:00:00+00:00",
+        "measurement_age_hours": 11.3149,
+        "eligible_age_hours": 11.3149,
+        "expected_feature_hours": 24,
+        "complete_feature_hours": 24,
+        "missing_eligible_hours": 0,
+        "duplicate_hours": 0,
+        "feature_window_complete": true,
+        "quality_policy": "provisional",
+        "forecast_readiness_established": false
+      }
+    },
+    "freshness_utc_corrected": {
+      "path": "data/exploration/eea/e2a/freshness-probes/20261211T103421526034Z/response.bin",
+      "size_bytes": 47728,
+      "sha256": "92c39a9581cb0f6274aaebff100181d4a3a39e66f1ec91aba9a0c9e0a240f063",
+      "parquet_file_count": 25,
+      "zip_integrity_passed": true,
+      "request_parameters": {
+        "countries": [
+          "PT"
+        ],
+        "cities": [],
+        "pollutants": [
+          "http://dd.eionet.europa.eu/vocabulary/aq/pollutant/6001"
+        ],
+        "dataset": 1,
+        "dateTimeStart": "2026-12-08T00:00:00+00:00",
+        "dateTimeEnd": "2026-12-12T00:00:00+00:00",
+        "aggregationType": "hour",
+        "compress": true
+      },
+      "acquired_at_utc": "2026-12-11T10:34:25.424313+00:00",
+      "observation_count": 1933,
+      "sampling_point_count": 25,
+      "acquisition_metadata_path": "data/exploration/eea/e2a/freshness-probes/20261211T103421526034Z/response-metadata.json",
+      "freshness": {
+        "acquired_at_utc": "2026-12-11T10:34:25.424313+00:00",
+        "source_timezone": "UTC+01:00",
+        "total_records": 1933,
+        "latest_measurement_end_utc": "2026-12-11T08:00:00+00:00",
+        "latest_eligible_end_utc": "2026-12-11T06:00:00+00:00",
+        "measurement_age_hours": 2.5737,
+        "eligible_age_hours": 4.5737,
+        "expected_feature_hours": 24,
+        "complete_feature_hours": 24,
+        "missing_eligible_hours": 0,
+        "duplicate_hours": 0,
+        "feature_window_complete": true,
+        "quality_policy": "provisional",
+        "forecast_readiness_established": false
+      }
+    }
+  },
+  "archive_accounting": {
+    "acquisition_count": 6,
+    "total_size_bytes": 335948,
+    "total_parquet_file_instances": 150,
+    "total_observation_instances": 21175,
+    "observation_counts_include_overlap": true
+  },
+  "schema_assessment": {
+    "initial_e2a_files_profiled": 25,
+    "columns": 12,
+    "compatible_with_reference_e1a_schema": true,
+    "all_historical_file_schemas_verified": false
+  },
+  "timestamp_policy": {
+    "api_request_timezone": "UTC",
+    "hourly_source_timezone": "UTC+01:00",
+    "canonical_measurement_timezone": "UTC",
+    "apply_daylight_saving": false,
+    "preserve_original_timestamps": true,
+    "result_time_timezone_verified": false,
+    "calendar_date_filtering_observed": true,
+    "provider_internal_filtering_confirmed": false
+  },
+  "boundary_reconciliation": {
+    "initial_vs_test_a_identical": 3974,
+    "test_a_vs_test_b_identical": 3974,
+    "test_a_vs_test_b_new": 170,
+    "test_a_vs_test_b_absent": 0
+  },
+  "revision_assessment": {
+    "previous_records": 4144,
+    "repeated_records": 4800,
+    "identical_records": 3144,
+    "reporting_metadata_only_revisions": 974,
+    "measurement_revisions": 26,
+    "new_observations": 656,
+    "absent_observations": 0,
+    "value_changes": 24,
+    "validity_changes": 25,
+    "verification_changes": 0,
+    "value_and_validity_changes": 23,
+    "validity_only_changes": 2,
+    "value_only_changes": 1,
+    "affected_sampling_points": 12,
+    "maximum_revision_depth_hours": 4,
+    "revision_depth_definition": "Relative to the previous station measurement boundary, not publication latency",
+    "maximum_revision_delay_established": false
+  },
+  "forecasting_candidate": {
+    "station_name": "Olivais",
+    "station_code": "PT03071",
+    "sampling_point": "PT/SPO-PT03071_06001_100",
+    "latitude": 38.769783,
+    "longitude": -9.107292,
+    "selection_status": "provisional",
+    "latest_probe_records": 81,
+    "latest_probe_eligible_records": 79,
+    "latest_probe_excluded_records": 2,
+    "latest_probe_feature_window_hours": 24
+  },
+  "proposed_ingestion_configuration": {
+    "frequency_hours": 1,
+    "routine_lookback_hours": 72,
+    "extended_reconciliation_days": 7,
+    "extended_reconciliation_frequency_hours": 24,
+    "raw_snapshots_immutable": true,
+    "revision_aware_reconciliation": true,
+    "configuration_status": "proposed"
+  },
+  "limitations": {
+    "licensing_verified": false,
+    "operational_quality_policy_finalised": false,
+    "freshness_sla_established": false,
+    "api_rate_limits_verified": false,
+    "production_reliability_established": false,
+    "e1a_e2a_precedence_finalised": false,
+    "forecast_readiness_established": false,
+    "weather_feasibility_completed": false
+  },
+  "verification": {
+    "all_six_archive_checksums_verified": true,
+    "all_six_zip_integrity_checks_passed": true,
+    "repeated_request_parameters_match": true,
+    "revision_accounting_passed": true,
+    "exploratory_acquisition_feasibility": "passed",
+    "observation_counts_source": "prior profiling results",
+    "extracted_files_independently_reverified": false
+  },
+  "implementation_selection": {
+    "status": "selected_for_initial_implementation",
+    "decision_date": "2026-12-11",
+    "station_name": "Olivais",
+    "eea_station_code": "PT03071",
+    "apa_station_id": 3071,
+    "sampling_point": "PT/SPO-PT03071_06001_100",
+    "pollutant": "PM2.5",
+    "prediction_horizon_hours": 24,
+    "prediction_horizon_reference": "issuance_time",
+    "decision_reference": "docs/decisions/0009-initial-source-and-station-selection.md",
+    "configuration_reference": "config/project.yaml",
+    "production_readiness_established": false
+  }
+}

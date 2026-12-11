@@ -1,0 +1,102 @@
+{
+  "manifest_version": "1.0",
+  "dataset_id": "portugal_air_quality_reference_metadata_exploration",
+  "dataset_purpose": "exploration",
+  "sources": {
+    "eea_metadata": {
+      "provider": "European Environment Agency",
+      "acquisition_date": "2026-12-07",
+      "acquisition_method": "programmatic_download",
+      "source_url": "https://ereporting.blob.core.windows.net/downloadservice/metadata.csv",
+      "path": "data/exploration/eea/metadata/metadata.csv",
+      "size_bytes": 13574537,
+      "sha256": "86ae1230be7eab6be56b5fd562735c431bdfb58266ee70441f12da1ce13dcf15",
+      "column_count": 25,
+      "record_count": 44523,
+      "country_count": 38,
+      "portugal_station_count": 107,
+      "portugal_sampling_point_count": 706,
+      "portugal_pm25_sampling_point_count": 27,
+      "portugal_pm25_valid_coordinate_pairs": 0,
+      "historical_applicability_verified": false,
+      "licensing_verified": false
+    },
+    "apa_metadata": {
+      "provider": "Portuguese Environment Agency",
+      "acquisition_date": "2026-12-08",
+      "acquisition_method": "rest_api",
+      "source_url": "https://sniambgeoogc.apambiente.pt/getogc/rest/services/SNIAmb/Qualidade_do_Ar/MapServer/0/query",
+      "query_parameters": {
+        "where": "1=1",
+        "outFields": "*",
+        "returnGeometry": true,
+        "outSR": 4326,
+        "f": "geojson"
+      },
+      "path": "data/exploration/apa/metadata/stations.geojson",
+      "format": "geojson",
+      "size_bytes": 18024,
+      "sha256": "665fe7187741f916d9c083fa10397379238b14cf9c8f4c818220732d4b47f9da",
+      "feature_count": 73,
+      "independent_api_record_count": 73,
+      "missing_geometries": 0,
+      "coordinate_validation_passed": true,
+      "normalised_identifier_uniqueness_passed": true,
+      "historical_applicability_verified": false,
+      "licensing_verified": false
+    }
+  },
+  "reconciliation": {
+    "measurement_dataset_id": "eea_pm25_portugal_2025_exploration",
+    "historical_sampling_points": 30,
+    "derived_station_codes": 30,
+    "eea_metadata_matches": 21,
+    "eea_metadata_unmatched": 9,
+    "eea_metadata_only_points": 6,
+    "apa_geographic_matches": 30,
+    "apa_geographic_unmatched": 0,
+    "both_reference_sources_matched": 21,
+    "geography_recovered_without_eea_metadata": 9,
+    "national_identifier_matches": 24,
+    "national_identifier_apa_missing": 3,
+    "national_identifier_conflicts": 0,
+    "original_observation_count": 228492,
+    "joined_aggregate_observation_count": 228492,
+    "aggregate_record_count_preserved": true,
+    "full_row_level_enrichment_validated": false,
+    "identifier_normalisation": "PT followed by five-digit zero-padded APA identifier",
+    "scripts": [
+      "scripts/exploration/reconcile_eea_metadata.py",
+      "scripts/exploration/reconcile_apa_geography.py"
+    ]
+  },
+  "provisional_forecasting_candidate": {
+    "station_code": "PT03071",
+    "station_name": "Olivais",
+    "apa_station_id": 3071,
+    "sampling_point": "PT/SPO-PT03071_06001_100",
+    "latitude": 38.769783,
+    "longitude": -9.107292,
+    "station_type": "background",
+    "station_area": "urban",
+    "measurement_type": "automatic",
+    "expected_hourly_observations": 8760,
+    "flag_1_observations": 8724,
+    "provisional_annual_coverage_pct": 99.59,
+    "selection_status": "provisional"
+  },
+  "implementation_selection": {
+    "status": "selected_for_initial_implementation",
+    "decision_date": "2026-12-11",
+    "station_name": "Olivais",
+    "eea_station_code": "PT03071",
+    "apa_station_id": 3071,
+    "sampling_point": "PT/SPO-PT03071_06001_100",
+    "pollutant": "PM2.5",
+    "prediction_horizon_hours": 24,
+    "prediction_horizon_reference": "issuance_time",
+    "decision_reference": "docs/decisions/0009-initial-source-and-station-selection.md",
+    "configuration_reference": "config/project.yaml",
+    "production_readiness_established": false
+  }
+}

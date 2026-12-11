@@ -1,0 +1,98 @@
+# Initial implementation scope.
+# Operational settings are provisional.
+# This configuration is not yet consumed by the pipeline.
+
+project:
+  name: air-quality-data-platform
+  configuration_version: "1.0"
+  timezone: UTC
+
+stations:
+  - station_id: PT03071
+    name: Olivais
+    country_code: PT
+    apa_station_id: 3071
+    latitude: 38.769783
+    longitude: -9.107292
+    station_type: background
+    station_area: urban
+    enabled: true
+
+    pollutants:
+      - name: PM2.5
+        eea_pollutant_code: 6001
+        sampling_point: PT/SPO-PT03071_06001_100
+        unit: ug.m-3
+
+historical:
+  start_date: "2025-01-01"
+  end_date_exclusive: "2026-01-01"
+
+air_quality:
+  historical_source: eea_e1a
+  operational_source: eea_e2a
+  source_hourly_timezone: "UTC+01:00"
+  normalised_timezone: UTC
+  operational_interval_seconds: 3600
+  routine_lookback_hours: 72
+  extended_lookback_days: 7
+  extended_reconciliation_interval_seconds: 86400
+
+reference_data:
+  station_attributes_source: eea_metadata
+  station_geography_source: apa
+  refresh_interval_seconds: 604800
+
+weather:
+  reanalysis_model: era5
+  forecast_model: ecmwf_ifs
+
+  metadata_url: https://api.open-meteo.com/data/ecmwf_ifs/static/meta.json
+  single_runs_url: https://single-runs-api.open-meteo.com/v1/forecast
+  historical_weather_url: https://archive-api.open-meteo.com/v1/archive
+
+  sensor_interval_seconds: 900
+  synchronisation_buffer_seconds: 600
+  requested_forecast_hours: 72
+
+  variables:
+    - temperature_2m
+    - relative_humidity_2m
+    - dew_point_2m
+    - precipitation
+    - surface_pressure
+    - wind_speed_10m
+    - wind_direction_10m
+    - cloud_cover
+
+  units:
+    temperature: celsius
+    wind_speed: ms
+    precipitation: mm
+
+prediction:
+  target: PM2.5
+  task: regression
+  horizon_hours: 24
+  horizon_reference: issuance_time
+  proposed_interval_seconds: 3600
+
+  # Final values require implementation-stage acceptance.
+  history_window_hours: null
+  maximum_measurement_age_hours: null
+  model_algorithm: null
+
+  readiness_gate_required: true
+
+storage:
+  bronze_root: data/bronze
+  silver_root: data/silver
+  gold_root: data/gold
+  immutable_raw_snapshots: true
+
+implementation_status:
+  operational_settings_finalised: false
+  licensing_verified: false
+  automated_ingestion_implemented: false
+  historical_weather_training_approved: false
+  prediction_readiness_established: false

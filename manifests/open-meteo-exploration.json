@@ -1,0 +1,547 @@
+{
+  "manifest_version": "1.0",
+  "dataset_id": "open_meteo_olivais_exploration",
+  "dataset_purpose": "exploration",
+  "provider": "Open-Meteo",
+  "exploration_date": "2026-12-11",
+  "station": {
+    "station_name": "Olivais",
+    "eea_station_code": "PT03071",
+    "apa_station_id": 3071,
+    "sampling_point": "PT/SPO-PT03071_06001_100",
+    "requested_latitude": 38.769783,
+    "requested_longitude": -9.107292,
+    "selection_status": "provisional"
+  },
+  "acquisitions": [
+    {
+      "acquisition_id": "historical_era5",
+      "weather_model": "era5",
+      "raw_path": "data/exploration/open-meteo/historical/olivais-era5.json",
+      "format": "json",
+      "size_bytes": 487253,
+      "sha256": "76bbe1b88b4c6c4057840b3e321dc5dd832c21769b3d6edfe3de4ddfb201ddae",
+      "inventory_checksum_match": true,
+      "acquisition_checksum_file_present": false,
+      "http_status": 200,
+      "request_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.769783&longitude=-9.107292&start_date=2024-12-31&end_date=2026-01-01&hourly=temperature_2m%2crelative_humidity_2m%2cdew_point_2m%2cprecipitation%2csurface_pressure%2cwind_speed_10m%2cwind_direction_10m%2ccloud_cover&models=era5&timezone=GMT&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm",
+      "request_parameters": {
+        "latitude": [
+          "38.769783"
+        ],
+        "longitude": [
+          "-9.107292"
+        ],
+        "start_date": [
+          "2024-12-31"
+        ],
+        "end_date": [
+          "2026-01-01"
+        ],
+        "hourly": [
+          "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,surface_pressure,wind_speed_10m,wind_direction_10m,cloud_cover"
+        ],
+        "models": [
+          "era5"
+        ],
+        "timezone": [
+          "GMT"
+        ],
+        "wind_speed_unit": [
+          "ms"
+        ],
+        "temperature_unit": [
+          "celsius"
+        ],
+        "precipitation_unit": [
+          "mm"
+        ]
+      },
+      "request_started_at_utc": null,
+      "acquired_at_utc": "2026-12-11T10:47:54+00:00",
+      "response_headers_path": "data/exploration/open-meteo/historical/response-headers.txt",
+      "acquisition_summary_path": "data/exploration/open-meteo/historical/acquisition-summary.txt",
+      "response_profile": {
+        "returned_latitude": 38.75,
+        "returned_longitude": -9.0,
+        "returned_elevation": 38.0,
+        "utc_offset_seconds": 0,
+        "hourly_record_count": 8808,
+        "first_valid_time": "2024-12-31T00:00",
+        "last_valid_time": "2026-01-01T23:00",
+        "hourly_units": {
+          "time": "iso8601",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "dew_point_2m": "°C",
+          "precipitation": "mm",
+          "surface_pressure": "hPa",
+          "wind_speed_10m": "m/s",
+          "wind_direction_10m": "°",
+          "cloud_cover": "%"
+        },
+        "null_counts": {
+          "temperature_2m": 0,
+          "relative_humidity_2m": 0,
+          "dew_point_2m": 0,
+          "precipitation": 0,
+          "surface_pressure": 0,
+          "wind_speed_10m": 0,
+          "wind_direction_10m": 0,
+          "cloud_cover": 0
+        },
+        "requested_run": null
+      }
+    },
+    {
+      "acquisition_id": "archived_run_0000",
+      "weather_model": "ecmwf_ifs",
+      "raw_path": "data/exploration/open-meteo/single-runs/20251101T0000Z/response.json",
+      "format": "json",
+      "size_bytes": 4558,
+      "sha256": "e6439312c437bf8188fb95528a933df32dbc5fe622376e3878235771fb5551b8",
+      "inventory_checksum_match": true,
+      "acquisition_checksum_file_present": true,
+      "http_status": 200,
+      "request_url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=38.769783&longitude=-9.107292&models=ecmwf_ifs&run=2025-11-01T00%3a00&forecast_hours=72&hourly=temperature_2m%2crelative_humidity_2m%2cdew_point_2m%2cprecipitation%2csurface_pressure%2cwind_speed_10m%2cwind_direction_10m%2ccloud_cover&timezone=GMT&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm",
+      "request_parameters": {
+        "latitude": [
+          "38.769783"
+        ],
+        "longitude": [
+          "-9.107292"
+        ],
+        "models": [
+          "ecmwf_ifs"
+        ],
+        "run": [
+          "2025-11-01T00:00"
+        ],
+        "forecast_hours": [
+          "72"
+        ],
+        "hourly": [
+          "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,surface_pressure,wind_speed_10m,wind_direction_10m,cloud_cover"
+        ],
+        "timezone": [
+          "GMT"
+        ],
+        "wind_speed_unit": [
+          "ms"
+        ],
+        "temperature_unit": [
+          "celsius"
+        ],
+        "precipitation_unit": [
+          "mm"
+        ]
+      },
+      "request_started_at_utc": "2026-12-11T11:45:06+00:00",
+      "acquired_at_utc": "2026-12-11T11:45:06+00:00",
+      "response_headers_path": "data/exploration/open-meteo/single-runs/20251101T0000Z/response-headers.txt",
+      "acquisition_summary_path": "data/exploration/open-meteo/single-runs/20251101T0000Z/acquisition-summary.txt",
+      "response_profile": {
+        "returned_latitude": 38.84007,
+        "returned_longitude": -9.098358,
+        "returned_elevation": 38.0,
+        "utc_offset_seconds": 0,
+        "hourly_record_count": 72,
+        "first_valid_time": "2025-11-01T00:00",
+        "last_valid_time": "2025-11-03T23:00",
+        "hourly_units": {
+          "time": "iso8601",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "dew_point_2m": "°C",
+          "precipitation": "mm",
+          "surface_pressure": "hPa",
+          "wind_speed_10m": "m/s",
+          "wind_direction_10m": "°",
+          "cloud_cover": "%"
+        },
+        "null_counts": {
+          "temperature_2m": 0,
+          "relative_humidity_2m": 0,
+          "dew_point_2m": 0,
+          "precipitation": 1,
+          "surface_pressure": 0,
+          "wind_speed_10m": 0,
+          "wind_direction_10m": 0,
+          "cloud_cover": 0
+        },
+        "requested_run": "2025-11-01T00:00"
+      }
+    },
+    {
+      "acquisition_id": "archived_run_1200",
+      "weather_model": "ecmwf_ifs",
+      "raw_path": "data/exploration/open-meteo/single-runs/20251101T1200Z/response.json",
+      "format": "json",
+      "size_bytes": 4556,
+      "sha256": "4f816795a12ad2aaa30bbe33e78c88a053ea60d8275c3e057dfaff86d7c04c52",
+      "inventory_checksum_match": true,
+      "acquisition_checksum_file_present": true,
+      "http_status": 200,
+      "request_url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=38.769783&longitude=-9.107292&models=ecmwf_ifs&run=2025-11-01T12%3a00&forecast_hours=72&hourly=temperature_2m%2crelative_humidity_2m%2cdew_point_2m%2cprecipitation%2csurface_pressure%2cwind_speed_10m%2cwind_direction_10m%2ccloud_cover&timezone=GMT&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm",
+      "request_parameters": {
+        "latitude": [
+          "38.769783"
+        ],
+        "longitude": [
+          "-9.107292"
+        ],
+        "models": [
+          "ecmwf_ifs"
+        ],
+        "run": [
+          "2025-11-01T12:00"
+        ],
+        "forecast_hours": [
+          "72"
+        ],
+        "hourly": [
+          "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,surface_pressure,wind_speed_10m,wind_direction_10m,cloud_cover"
+        ],
+        "timezone": [
+          "GMT"
+        ],
+        "wind_speed_unit": [
+          "ms"
+        ],
+        "temperature_unit": [
+          "celsius"
+        ],
+        "precipitation_unit": [
+          "mm"
+        ]
+      },
+      "request_started_at_utc": "2026-12-11T12:15:58+00:00",
+      "acquired_at_utc": "2026-12-11T12:15:59+00:00",
+      "response_headers_path": "data/exploration/open-meteo/single-runs/20251101T1200Z/response-headers.txt",
+      "acquisition_summary_path": "data/exploration/open-meteo/single-runs/20251101T1200Z/acquisition-summary.txt",
+      "response_profile": {
+        "returned_latitude": 38.84007,
+        "returned_longitude": -9.098358,
+        "returned_elevation": 38.0,
+        "utc_offset_seconds": 0,
+        "hourly_record_count": 72,
+        "first_valid_time": "2025-11-01T12:00",
+        "last_valid_time": "2025-11-04T11:00",
+        "hourly_units": {
+          "time": "iso8601",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "dew_point_2m": "°C",
+          "precipitation": "mm",
+          "surface_pressure": "hPa",
+          "wind_speed_10m": "m/s",
+          "wind_direction_10m": "°",
+          "cloud_cover": "%"
+        },
+        "null_counts": {
+          "temperature_2m": 0,
+          "relative_humidity_2m": 0,
+          "dew_point_2m": 0,
+          "precipitation": 1,
+          "surface_pressure": 0,
+          "wind_speed_10m": 0,
+          "wind_direction_10m": 0,
+          "cloud_cover": 0
+        },
+        "requested_run": "2025-11-01T12:00"
+      }
+    },
+    {
+      "acquisition_id": "operational_forecast",
+      "weather_model": "ecmwf_ifs",
+      "raw_path": "data/exploration/open-meteo/operational/20261211T122103Z/response.json",
+      "format": "json",
+      "size_bytes": 4389,
+      "sha256": "462ee96547df12080484bd06ea13017c48b1be17996465b4df8c2d6f8e44ed86",
+      "inventory_checksum_match": true,
+      "acquisition_checksum_file_present": true,
+      "http_status": 200,
+      "request_url": "https://api.open-meteo.com/v1/forecast?latitude=38.769783&longitude=-9.107292&models=ecmwf_ifs&forecast_hours=72&hourly=temperature_2m%2crelative_humidity_2m%2cdew_point_2m%2cprecipitation%2csurface_pressure%2cwind_speed_10m%2cwind_direction_10m%2ccloud_cover&timezone=GMT&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm",
+      "request_parameters": {
+        "latitude": [
+          "38.769783"
+        ],
+        "longitude": [
+          "-9.107292"
+        ],
+        "models": [
+          "ecmwf_ifs"
+        ],
+        "forecast_hours": [
+          "72"
+        ],
+        "hourly": [
+          "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,surface_pressure,wind_speed_10m,wind_direction_10m,cloud_cover"
+        ],
+        "timezone": [
+          "GMT"
+        ],
+        "wind_speed_unit": [
+          "ms"
+        ],
+        "temperature_unit": [
+          "celsius"
+        ],
+        "precipitation_unit": [
+          "mm"
+        ]
+      },
+      "request_started_at_utc": "2026-12-11T12:21:03+00:00",
+      "acquired_at_utc": "2026-12-11T12:21:04+00:00",
+      "response_headers_path": "data/exploration/open-meteo/operational/20261211T122103Z/response-headers.txt",
+      "acquisition_summary_path": "data/exploration/open-meteo/operational/20261211T122103Z/acquisition-summary.txt",
+      "response_profile": {
+        "returned_latitude": 38.84007,
+        "returned_longitude": -9.098358,
+        "returned_elevation": 38.0,
+        "utc_offset_seconds": 0,
+        "hourly_record_count": 72,
+        "first_valid_time": "2026-12-11T12:00",
+        "last_valid_time": "2026-12-14T11:00",
+        "hourly_units": {
+          "time": "iso8601",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "dew_point_2m": "°C",
+          "precipitation": "mm",
+          "surface_pressure": "hPa",
+          "wind_speed_10m": "m/s",
+          "wind_direction_10m": "°",
+          "cloud_cover": "%"
+        },
+        "null_counts": {
+          "temperature_2m": 0,
+          "relative_humidity_2m": 0,
+          "dew_point_2m": 0,
+          "precipitation": 0,
+          "surface_pressure": 0,
+          "wind_speed_10m": 0,
+          "wind_direction_10m": 0,
+          "cloud_cover": 0
+        },
+        "requested_run": null
+      }
+    },
+    {
+      "acquisition_id": "model_metadata",
+      "weather_model": "ecmwf_ifs",
+      "raw_path": "data/exploration/open-meteo/model-metadata/20261211T123705Z/response.json",
+      "format": "json",
+      "size_bytes": 658,
+      "sha256": "02c9a635bed2d466dc8b5029e8ab3c6de04ab942b47ea4faf799428dc90c3d38",
+      "inventory_checksum_match": true,
+      "acquisition_checksum_file_present": true,
+      "http_status": 200,
+      "request_url": "https://api.open-meteo.com/data/ecmwf_ifs/static/meta.json",
+      "request_parameters": {},
+      "request_started_at_utc": "2026-12-11T12:37:05+00:00",
+      "acquired_at_utc": "2026-12-11T12:37:05+00:00",
+      "response_headers_path": "data/exploration/open-meteo/model-metadata/20261211T123705Z/response-headers.txt",
+      "acquisition_summary_path": "data/exploration/open-meteo/model-metadata/20261211T123705Z/acquisition-summary.txt",
+      "response_profile": {
+        "model_run_time_utc": "2026-12-11T06:00:00+00:00",
+        "reported_availability_time_utc": "2026-12-11T12:01:13+00:00",
+        "reported_modification_time_utc": "2026-12-11T12:01:13+00:00",
+        "reported_data_end_time_utc": "2026-12-17T07:00:00+00:00",
+        "availability_delay_seconds": 21673,
+        "temporal_resolution_seconds": 3600,
+        "update_interval_seconds": 21600,
+        "crs_wkt": "GEOGCRS[\"Reduced Gaussian Grid\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563]],\n    CS[ellipsoidal,2],\n        AXIS[\"latitude\",north],\n        AXIS[\"longitude\",east],\n        ANGLEUNIT[\"degree\",0.0174532925199433],\n    REMARK[\"Reduced Gaussian Grid O1280 (ECMWF)\"],\n    USAGE[\n        SCOPE[\"grid\"],\n        BBOX[-90,-180.0,90,180]]]"
+      }
+    },
+    {
+      "acquisition_id": "metadata_driven_run",
+      "weather_model": "ecmwf_ifs",
+      "raw_path": "data/exploration/open-meteo/metadata-driven-runs/20261211T124048Z/response.json",
+      "format": "json",
+      "size_bytes": 4390,
+      "sha256": "73ef132b86f6381acb023ed5890dea90f3ceef02759b4c4f69c04e3aeb6e43cd",
+      "inventory_checksum_match": true,
+      "acquisition_checksum_file_present": true,
+      "http_status": 200,
+      "request_url": "https://single-runs-api.open-meteo.com/v1/forecast?latitude=38.769783&longitude=-9.107292&models=ecmwf_ifs&run=2026-12-11T06%3a00&forecast_hours=72&hourly=temperature_2m%2crelative_humidity_2m%2cdew_point_2m%2cprecipitation%2csurface_pressure%2cwind_speed_10m%2cwind_direction_10m%2ccloud_cover&timezone=GMT&wind_speed_unit=ms&temperature_unit=celsius&precipitation_unit=mm",
+      "request_parameters": {
+        "latitude": [
+          "38.769783"
+        ],
+        "longitude": [
+          "-9.107292"
+        ],
+        "models": [
+          "ecmwf_ifs"
+        ],
+        "run": [
+          "2026-12-11T06:00"
+        ],
+        "forecast_hours": [
+          "72"
+        ],
+        "hourly": [
+          "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation,surface_pressure,wind_speed_10m,wind_direction_10m,cloud_cover"
+        ],
+        "timezone": [
+          "GMT"
+        ],
+        "wind_speed_unit": [
+          "ms"
+        ],
+        "temperature_unit": [
+          "celsius"
+        ],
+        "precipitation_unit": [
+          "mm"
+        ]
+      },
+      "request_started_at_utc": "2026-12-11T12:40:48+00:00",
+      "acquired_at_utc": "2026-12-11T12:40:48+00:00",
+      "response_headers_path": "data/exploration/open-meteo/metadata-driven-runs/20261211T124048Z/response-headers.txt",
+      "acquisition_summary_path": "data/exploration/open-meteo/metadata-driven-runs/20261211T124048Z/acquisition-summary.txt",
+      "response_profile": {
+        "returned_latitude": 38.84007,
+        "returned_longitude": -9.098358,
+        "returned_elevation": 38.0,
+        "utc_offset_seconds": 0,
+        "hourly_record_count": 72,
+        "first_valid_time": "2026-12-11T06:00",
+        "last_valid_time": "2026-12-14T05:00",
+        "hourly_units": {
+          "time": "iso8601",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "dew_point_2m": "°C",
+          "precipitation": "mm",
+          "surface_pressure": "hPa",
+          "wind_speed_10m": "m/s",
+          "wind_direction_10m": "°",
+          "cloud_cover": "%"
+        },
+        "null_counts": {
+          "temperature_2m": 0,
+          "relative_humidity_2m": 0,
+          "dew_point_2m": 0,
+          "precipitation": 1,
+          "surface_pressure": 0,
+          "wind_speed_10m": 0,
+          "wind_direction_10m": 0,
+          "cloud_cover": 0
+        },
+        "requested_run": "2026-12-11T06:00"
+      }
+    }
+  ],
+  "acquisition_accounting": {
+    "independent_api_acquisitions": 6,
+    "raw_response_bytes": 505804,
+    "linked_metadata_copy_bytes": 658
+  },
+  "metadata_driven_lineage": {
+    "source_acquisition_id": "model_metadata",
+    "forecast_acquisition_id": "metadata_driven_run",
+    "source_metadata_sha256": "02c9a635bed2d466dc8b5029e8ab3c6de04ab942b47ea4faf799428dc90c3d38",
+    "linked_metadata_path": "data/exploration/open-meteo/metadata-driven-runs/20261211T124048Z/source-metadata.json",
+    "requested_run": "2026-12-11T06:00",
+    "metadata_linkage_validated": true,
+    "requested_run_linkage_validated": true,
+    "explicit_response_run_identity_present": false,
+    "independent_run_identity_verified": false
+  },
+  "analytical_findings": {
+    "evidence_basis": "Previously completed exploration profiles",
+    "historical_weather": {
+      "hourly_records": 8808,
+      "utc_2025_records": 8760,
+      "missing_hourly_timestamps": 0,
+      "null_weather_values": 0,
+      "dew_point_above_temperature_records": 1,
+      "anomaly_retained": true
+    },
+    "eea_temporal_alignment": {
+      "join_key": "measurement_end_utc",
+      "air_quality_records": 8760,
+      "weather_matched_records": 8760,
+      "unmatched_records": 0,
+      "strict_quality_eligible_records": 8724,
+      "excluded_records": 36,
+      "join_cardinality_passed": true,
+      "point_in_time_availability_verified": false
+    },
+    "archived_forecast_comparison": {
+      "model_runs": 2,
+      "forecast_records": 144,
+      "distinct_valid_timestamps": 84,
+      "overlapping_valid_timestamps": 60,
+      "temperature_changed_at_overlap": 55,
+      "assumed_availability_delay_hours": 6,
+      "simulated_selection_passed": true,
+      "historical_availability_verified": false
+    },
+    "operational_forecast": {
+      "hourly_records": 72,
+      "complete_future_weather_hours": 24,
+      "explicit_run_identity_present": false
+    },
+    "metadata_driven_forecast": {
+      "hourly_records": 72,
+      "complete_future_weather_hours": 24,
+      "null_precipitation_lead_zero": true,
+      "same_grid_as_archived_reference": true,
+      "seconds_since_reported_availability": 2375,
+      "remaining_coverage_hours": 64.32,
+      "single_run_acquisition_succeeded": true,
+      "first_single_run_availability_verified": false
+    }
+  },
+  "proposed_operational_configuration": {
+    "status": "provisional",
+    "model": "ecmwf_ifs",
+    "discovery": "model_metadata_api",
+    "acquisition": "single_runs_api",
+    "sensor_interval_seconds": 900,
+    "proposed_synchronisation_buffer_seconds": 600,
+    "requested_forecast_hours": 72,
+    "pm25_prediction_horizon_hours": 24,
+    "storage_policy": "immutable_raw_snapshots"
+  },
+  "verification_scope": {
+    "raw_response_checksums_reverified": true,
+    "response_sizes_reverified": true,
+    "metadata_lineage_reverified": true,
+    "all_analytical_profiles_reexecuted": false
+  },
+  "limitations": {
+    "licensing_verified": false,
+    "api_usage_limits_verified": false,
+    "historical_forecast_coverage_verified": false,
+    "historical_operational_provenance_verified": false,
+    "historical_point_in_time_availability_verified": false,
+    "model_version_compatibility_verified": false,
+    "training_serving_consistency_verified": false,
+    "forecast_readiness_established": false,
+    "dagster_pipeline_implemented": false,
+    "training_dataset_created": false
+  },
+  "documentation": {
+    "data_source": "docs/data-sources/open-meteo-weather.md",
+    "architecture_decision": "docs/decisions/0008-weather-acquisition-strategy.md",
+    "learning_notes": "docs/learning-notes/06-weather-forecasts-and-point-in-time-data.md"
+  },
+  "implementation_selection": {
+    "status": "selected_for_initial_implementation",
+    "decision_date": "2026-12-11",
+    "station_name": "Olivais",
+    "eea_station_code": "PT03071",
+    "apa_station_id": 3071,
+    "sampling_point": "PT/SPO-PT03071_06001_100",
+    "pollutant": "PM2.5",
+    "prediction_horizon_hours": 24,
+    "prediction_horizon_reference": "issuance_time",
+    "decision_reference": "docs/decisions/0009-initial-source-and-station-selection.md",
+    "configuration_reference": "config/project.yaml",
+    "production_readiness_established": false
+  }
+}
