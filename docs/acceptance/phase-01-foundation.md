@@ -2,10 +2,10 @@
 
 ## Status
 
-Technical foundation acceptance passed.
+Accepted and closed.
 
-Final Git baseline publication and development workflow
-establishment remain pending.
+Technical foundation acceptance, Git baseline publication
+and development workflow establishment have passed.
 
 ## Date
 
@@ -33,7 +33,7 @@ forecast issuance.
 | 1G - Dataset provenance | Accepted |
 | 1H - DuckDB and Parquet exploration | Accepted |
 | 1I - Data-source and station feasibility | Accepted |
-| 1J - Foundation acceptance and Git workflow | In progress |
+| 1J - Foundation acceptance and Git workflow | Accepted |
 
 ## Development environment
 
@@ -259,12 +259,32 @@ It does not establish:
 - Operational prediction readiness.
 - Production deployment readiness.
 
-## Remaining closure actions
+## Final closure evidence
 
-- Review final documentation.
-- Stage and inspect intended Git contents.
-- Perform credential and repository security review.
-- Create the initial foundation commit.
-- Publish and verify the GitHub baseline.
-- Establish the development branching workflow.
-- Record final foundation closure.
+Closure date: 2026-12-11
+
+Technical foundation baseline commit:
+
+    888846c1c8ea446ae455383b7769ccc11f369bac
+
+The initial baseline contained 57 committed files.
+
+Verified outcomes:
+
+- Initial Git commit created successfully.
+- GitHub main branch published successfully.
+- Local and remote main commit identities matched.
+- Development branch created and published.
+- Local and remote dev commit identities matched.
+- Main and dev shared the technical foundation baseline.
+- Working tree was clean.
+
+The staged credential pattern scan reported no candidates.
+This was a lightweight scan, not a comprehensive security
+assessment.
+
+All ten foundation milestones are accepted.
+
+The deferred implementation gates remain open.
+
+Phase 2 may begin.

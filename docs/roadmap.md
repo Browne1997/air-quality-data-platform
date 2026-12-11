@@ -23,7 +23,7 @@ Olivais, 24 hours after forecast issuance.
 
 ## Phase 1: Project foundation
 
-Status: Final closure in progress.
+Status: Complete and accepted on 2026-12-11.
 
 Scope:
 
@@ -41,7 +41,7 @@ Acceptance reference:
 
 ## Phase 2: Dagster assets and automated ingestion
 
-Status: Pending.
+Status: Next implementation phase.
 
 Proposed sequence:
 

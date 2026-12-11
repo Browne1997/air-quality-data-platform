@@ -20,12 +20,13 @@ stations and pollutants through configuration.
 
 ## Current status
 
-Phase 1: Project foundation.
+Phase 1: Project foundation - complete.
 
-Technical foundation and source feasibility have passed.
+Technical foundation, source feasibility, Git baseline
+publication and development workflow establishment
+have passed.
 
-Final foundation documentation and Git workflow
-establishment are in progress.
+Phase 2: Dagster assets and automated ingestion - next.
 
 Automated ingestion assets, training pipelines and
 operational prediction services are not yet implemented.
@@ -78,7 +79,7 @@ not the currently implemented pipeline.
 | Polars | Candidate dataframe processing | Planned |
 | MLflow | ML experiment and model lifecycle management | Planned |
 | Docker | Containerised execution | Planned |
-| Git and GitHub | Version control | Baseline in progress |
+| Git and GitHub | Version control | Established |
 
 ## Data sources
 
@@ -120,8 +121,6 @@ and limitations.
 - VS Code recommended.
 
 ### Clone the repository
-
-Once the initial baseline has been published:
 
 ```bash
 git clone https://github.com/Browne1997/air-quality-data-platform.git

@@ -243,8 +243,6 @@ during pipeline implementation.
 
 ## Remaining practical exercises
 
-- Establish the first Git baseline.
-- Establish the development branching workflow.
 - Implement the first Dagster asset.
 - Test actual run-history persistence.
 - Implement partitioned ingestion.
@@ -252,3 +250,37 @@ during pipeline implementation.
 - Build reproducible training datasets.
 - Implement machine learning and MLflow.
 - Deploy and monitor the operational pipeline.
+
+## 16. Foundation closure and Git workflow
+
+Date: 2026-12-11
+
+The technical foundation was committed and published
+successfully.
+
+Initial baseline:
+
+    888846c1c8ea446ae455383b7769ccc11f369bac
+
+The initial commit contained 57 files.
+
+The development workflow uses:
+
+- main: accepted stable baselines.
+- dev: integrated development.
+- feature branches: isolated implementation tasks.
+
+Local and remote main and dev branches were verified
+against the same technical foundation commit.
+
+Git author identity and remote authentication are
+separate concerns.
+
+The initial commit required author identity configuration.
+
+The initial push failed because the first commit had
+not yet been created. Both issues were resolved.
+
+The foundation is accepted and closed.
+
+Phase 2 introduces actual Dagster ingestion assets.
